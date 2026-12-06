@@ -1,0 +1,159 @@
+StockCode,Description,Total_Quantity,Total_Revenue
+85123A,?,4000,0.00
+23343,"came coded as 20713",3100,0.00
+84988,?,3000,0.00
+47556B,"did  a credit  and did not tick ret",1300,0.00
+47566B,"incorrectly credited C550456 see 47",1300,0.00
+20713,"wrongly coded 23343",1000,0.00
+23343,"wrongly coded 20713",800,0.00
+21479,?,752,0.00
+84929,found,600,0.00
+20713,"Marked as 23343",400,0.00
+85107,check?,374,0.00
+21051,found,240,0.00
+23157,check,212,0.00
+23001,"TRAVEL CARD WALLET DOTCOMGIFTSHOP",200,0.00
+20713,found,200,0.00
+20713,"wrongly marked 23343",200,0.00
+21915,"John Lewis",200,0.00
+21181,"on cargo order",192,0.00
+21830,damaged,192,0.00
+23268,"Lighthouse Trading zero invc incorr",192,0.00
+21181,adjustment,190,0.00
+22117,check,184,0.00
+22467,"wrongly sold (22719) barcode",170,0.00
+82583,FBA,160,0.00
+21644,found,144,0.00
+22171,?,142,0.00
+47503A,check,121,0.00
+20984,found,120,0.00
+72803A,?,117,0.00
+23084,"website fixed",110,0.00
+20832,check,110,0.00
+21098,"had been put aside",108,0.00
+23135,?,101,0.00
+21621,"rcvd be air temp fix for dotcom sit",100,0.00
+23200,"mailout ",100,0.00
+23202,mailout,100,0.00
+23203,mailout,100,0.00
+23209,mailout,100,0.00
+22759,found,96,0.00
+22740,adjustment,89,0.00
+17091A,found,84,0.00
+84279P,found,84,0.00
+22734,amazon,80,0.00
+21804,check,80,0.00
+21147,found,72,0.00
+21174,found,71,0.00
+47503H,found,66,0.00
+84876B,found,66,0.00
+82583,amazon,64,0.00
+35968,Found,63,0.00
+22533,check,60,0.00
+20754,Found,57,0.00
+72802A,"Had been put aside.",54,0.00
+85135B,Found,53,0.00
+85185B,"Found in w/hse",50,0.00
+21937,found,50,0.00
+21192,"wrongly marked",48,0.00
+22812,check,48,0.00
+23131,"had been put aside",48,0.00
+16168M,found,44,0.00
+51020A,adjustment,41,0.00
+23404,check,41,0.00
+20748,Found,40,0.00
+22689,"had been put aside",40,0.00
+84944,found,37,0.00
+22035,"taig adjust",37,0.00
+85135C,found,36,0.00
+21736,Adjustment,34,0.00
+22149,check,34,0.00
+22121,"had been put aside",32,0.00
+16162M,"alan hodge cant mamage this section",30,0.00
+21644,check,27,0.00
+85054,found,27,0.00
+22837,Found,26,0.00
+35965,dotcom,26,0.00
+21700,check,26,0.00
+21811,check,26,0.00
+72127,"found box",24,0.00
+22501,Found,24,0.00
+35954,check,24,0.00
+85034A,check,24,0.00
+22823,test,22,0.00
+84944,"michel oops",22,0.00
+10080,check,22,0.00
+20665,dotcom,21,0.00
+22734,"amazon sales",20,0.00
+22687,"had been put aside",20,0.00
+21181,dotcom,20,0.00
+84659A,check,19,0.00
+35819B,check,18,0.00
+22759,check,17,0.00
+21578,found,16,0.00
+22139,amazon,15,0.00
+85019B,check,15,0.00
+17109D,Adjustment,14,0.00
+84050,check,14,0.00
+17012F,check,14,0.00
+22142,check,14,0.00
+47593A,found,13,0.00
+85017C,Found,13,0.00
+21992,check,13,0.00
+21829,adjustment,12,0.00
+gift_0001_20,"to push order througha s stock was ",10,0.00
+21794,adjustment,10,0.00
+46000U,check,10,0.00
+21823,"amazon adjust",10,0.00
+23118,"dotcom adjust",10,0.00
+35968,check,9,0.00
+22606,check,9,0.00
+22734,FOUND,8,0.00
+35965,found,6,0.00
+22087,Amazon,6,0.00
+85127,found,6,0.00
+84875D,found,5,0.00
+23595,adjustment,5,0.00
+23348,check,5,0.00
+PADS,"PADS TO MATCH ALL CUSHIONS",4,0.00
+23084,"allocate stock for dotcom orders ta",4,0.00
+23579,"Sale error",4,0.00
+84507C,adjustment,4,0.00
+21539,check,4,0.00
+22548,adjustment,4,0.00
+72817,dotcomstock,4,0.00
+21804,dotcom,4,0.00
+21319,adjustment,3,0.00
+21082,found,3,0.00
+35598C,found,3,0.00
+85135B,check,3,0.00
+82600,check,3,0.00
+37327,adjustment,3,0.00
+17136A,check,3,0.00
+84531A,returned,2,0.00
+84531B,returned,2,0.00
+48189,adjustment,2,0.00
+23084,"add stock to allocate online orders",2,0.00
+16207A,check,2,0.00
+22848,check,2,0.00
+23091,check,2,0.00
+85017C,adjustment,1,0.00
+22355,test,1,0.00
+23084,"for online retail orders",1,0.00
+85049B,Amazon,1,0.00
+23084,Amazon,1,0.00
+84877D,found,1,0.00
+20967,"Amazon Adjustment",1,0.00
+82613A,Amazon,1,0.00
+22687,adjustment,1,0.00
+35600A,"Found by jackie",1,0.00
+21349,check,1,0.00
+22925,check,1,0.00
+85231G,amazon,1,0.00
+72807A,AMAZON,1,0.00
+22848,AMAZON,1,0.00
+22176,amazon,1,0.00
+22925,AMAZON,1,0.00
+21888,Amazon,1,0.00
+21868,Amazon,1,0.00
+22927,Amazon,1,0.00
